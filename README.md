@@ -4,7 +4,13 @@ Fyra saker på hyllan och tre hör ihop. Barnet trycker på den som **inte** hö
 säger varför med kategoriens ord ("Snigeln hör inte hit – de andra kan flyga") och en stjärna
 flyger upp till stjärnraden. Sex frågor, sedan fest.
 
-Live: https://vilkenhorintehit.shipholm.dev
+Live: https://spel.shipholm.dev/vilkenhorintehit/ (spelar från startside-appen tills en egen
+Shipholm-plats finns — kontot har 50 av 50 appar, så `vilkenhorintehit.shipholm.dev` väntar på
+en ledig plats. Repot `enzotown/vilkenhorintehit` är pushat och redo.)
+
+Kopian som serveras ligger i `hubben/vilkenhorintehit/`; `spel/vilkenhorintehit/` är källan.
+Vid ändring: kopiera mappen till hubben, byt `og:image` till `https://spel.shipholm.dev/...`
+och bumpa hubbens cache.
 
 ## Mekaniken
 
